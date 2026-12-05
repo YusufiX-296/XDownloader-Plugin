@@ -1,0 +1,33 @@
+# XDownloader configuration
+# Runtime state (language, setup answers, registry) lives in state.yml.
+http:
+  connect-timeout-seconds: 15
+  read-timeout-seconds: 60
+  max-download-mb: 200
+  # Keep false. True lets /xd link reach loopback and LAN addresses.
+  allow-private-hosts: false
+ui:
+  page-size: 8
+  history-page-size: 7
+  progress-bar-segments: 20
+  progress-update-millis: 400
+logging:
+  buffer-lines: 500
+updates:
+  enabled: true
+  check-interval-minutes: 180
+  notify-on-join: true
+download:
+  target-folder: plugins
+providers:
+  modrinth:
+    enabled: true
+    base-url: "https://api.modrinth.com/v2"
+  hangar:
+    enabled: true
+    base-url: "https://hangar.papermc.io/api/v1"
+  curseforge:
+    enabled: true
+    base-url: "https://api.curseforge.com/v1"
+    # Required for CurseForge search; leave empty to disable that source.
+    api-key: ""

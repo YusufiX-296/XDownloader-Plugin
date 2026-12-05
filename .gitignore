@@ -1,0 +1,14 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+testserver/
+run/
+logs/
+state.yml
+*.part
+*.download

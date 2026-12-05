@@ -1,0 +1,25 @@
+name: XDownloader
+main: com.xdownloader.XDownloader
+version: ${version}
+api-version: '1.16'
+description: Search, install, update and repair Minecraft server plugins from chat.
+author: XDownloader
+website: https://github.com/xdownloader
+commands:
+  xd:
+    description: XDownloader root command.
+    usage: /xd help
+    aliases: [xdownloader, xdl]
+permissions:
+  xdownloader.admin:
+    description: Full XDownloader administration (setup, resetup, reload, allow-list, undo, configuration).
+    default: op
+  xdownloader.use:
+    description: Use downloads, dependencies, history, updates and repair.
+    default: op
+  xdownloader.*:
+    description: All XDownloader permissions.
+    default: op
+    children:
+      xdownloader.admin: true
+      xdownloader.use: true
